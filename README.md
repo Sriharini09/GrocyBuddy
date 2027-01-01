@@ -1,16 +1,68 @@
-# React + Vite
+# 🛒 GrocyBuddy – Smart Grocery Shopping & Budget Management Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+GrocyBuddy is a smart grocery management web application designed to simplify grocery shopping, compare prices, manage shopping lists, and track grocery budgets.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://grocybuddy-c91c9.web.app
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Dashboard:** View grocery shopping and budget statistics.
+- **Grocery Catalogue:** Browse 200 grocery products.
+- **Search & Categories:** Find products easily.
+- **Price Comparison:** Compare sample prices across three stores.
+- **Shopping List:** Add, remove, and update product quantities.
+- **Budget Tracker:** Monitor grocery spending and remaining budget.
+- **Firebase Authentication:** Secure user registration and login.
+- **Cloud Data Storage:** Save user-specific shopping cart and budget information.
+- **Responsive Design:** Accessible on desktop and mobile devices.
 
-## Expanding the Oxlint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- Vite
+- JavaScript
+- CSS
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Hosting
+- Lucide React
+
+## 🚀 Run Locally
+
+1. Clone the repository:
+
+   `git clone https://github.com/Sriharini09/GrocyBuddy.git`
+
+2. Navigate to the project folder:
+
+   `cd GrocyBuddy`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Configure your Firebase project in `src/firebase.js`.
+
+5. Start the development server:
+
+   `npm run dev`
+
+## 📦 Production Build
+
+`npm run build`
+
+## 💡 Note
+
+The grocery prices used in this project are sample demonstration prices and are not live market prices.
+
+## 👩‍💻 Developer
+
+**Sriharini**
+
+GitHub: https://github.com/Sriharini09
+
+---
+
+Made with ❤️ using React and Firebase.
